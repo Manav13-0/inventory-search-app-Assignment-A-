@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Barlow:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0d0f10;
+  --surface: #161a1d;
+  --surface2: #1e2429;
+  --border: #2a3038;
+  --accent: #f0a500;
+  --accent2: #e05c00;
+  --text: #e8eaed;
+  --muted: #8a949e;
+  --success: #2ecc71;
+  --danger: #e74c3c;
+  --radius: 4px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Barlow', sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+input, select, button { font-family: inherit; }
